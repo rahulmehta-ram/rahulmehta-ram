@@ -56,3 +56,10 @@
 [██████████]  Vibe Coding  · Rapid AI-assisted building & shipping
 [██░░░░░░░░]  YouTube      · Just starting out @EcommWithrahul
 ```
+
+<p align="left">
+  <img src="./assets/matrix.jpg" alt="Green binary code matrix representing coding and vibe coding" height="135" />
+  <img src="./assets/gym.jpg" alt="Hamster lifting a barbell wearing headphones in the gym" height="135" />
+  <img src="./assets/road.jpg" alt="Scenic open road leading through purple mountains toward a sunset sky" height="135" />
+  <img src="./assets/chicken.jpg" alt="Blocky voxel chicken standing on grass under a blue sky" height="135" />
+</p>
